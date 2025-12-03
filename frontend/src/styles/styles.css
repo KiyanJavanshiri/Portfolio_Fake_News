@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-bricolage: "Bricolage Grotesque", "sans-serif";
+  --color-main-black: #202124;
+  --color-main-red: #E63946;
+}
+
+@layer base {
+  body {
+    @apply font-bricolage transition-colors duration-350 ease-in-out dark:bg-main-black select-none;
+  }
+} 
+
+@layer utilities {
+  .icons-white-path {
+    & g path {
+      fill: #fff !important;
+    }
+  }
+}
